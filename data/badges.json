@@ -41725,11 +41725,6 @@
     "checked": true
   },
   {
-    "code": "dk033",
-    "amount": null,
-    "checked": false
-  },
-  {
     "code": "dk034",
     "amount": null,
     "checked": true
@@ -77142,11 +77137,6 @@
   {
     "code": "HAGRID",
     "amount": null,
-    "checked": true
-  },
-  {
-    "code": "Hagrid",
-    "amount": 18,
     "checked": true
   },
   {
@@ -113745,11 +113735,6 @@
     "checked": true
   },
   {
-    "code": "peg01",
-    "amount": null,
-    "checked": false
-  },
-  {
     "code": "PEPSI",
     "amount": null,
     "checked": true
@@ -125820,11 +125805,6 @@
     "checked": false
   },
   {
-    "code": "Ron",
-    "amount": null,
-    "checked": false
-  },
-  {
     "code": "RONJA",
     "amount": null,
     "checked": false
@@ -126136,11 +126116,6 @@
   },
   {
     "code": "RTS22",
-    "amount": null,
-    "checked": false
-  },
-  {
-    "code": "rts22",
     "amount": null,
     "checked": false
   },
@@ -153216,11 +153191,6 @@
   },
   {
     "code": "VOLDEMORT",
-    "amount": null,
-    "checked": false
-  },
-  {
-    "code": "voldemort",
     "amount": null,
     "checked": false
   },
